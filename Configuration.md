@@ -5,7 +5,7 @@
 Sample file 'GDriveBackup.json'
 
     {
-      "Version": "v0.9",
+      "Version": "v1.0",
       "Application": {
         "Name": "RM Google Drive Backup",
         "Version": "v0.9"
