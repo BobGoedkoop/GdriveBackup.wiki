@@ -1,4 +1,3 @@
-### Resources
 A list of resources that are useful and/or that I used for reference.
 
 Google Drive API overview
