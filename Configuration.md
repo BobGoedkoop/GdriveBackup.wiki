@@ -1,1 +1,20 @@
-Config
+
+
+### Json configuration file
+
+Sample file 'GDriveBackup.json'
+
+    {
+      "Version": "v0.9",
+      "Application": {
+        "Name": "RM Google Drive Backup",
+        "Version": "v0.9"
+      },
+      "LastRunDate": "2023-11-15T21:13:10.0302476Z",
+      "Debug": {
+        "Console": true
+      }
+    }
+
+
+
