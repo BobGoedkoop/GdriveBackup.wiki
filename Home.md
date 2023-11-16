@@ -1,5 +1,3 @@
-# GdriveBackup wiki!
-
 ### Actions & open issues
 Here I maintain a prioritized list of things I want/need to do or are issues that must be addressed.
 
